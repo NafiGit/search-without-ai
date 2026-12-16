@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search without AI – demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Search <span>without AI</span></h1>
+    <p class="tag">Demo page. Not Google, not affiliated with Google.</p>
+  </header>
+
+  <main>
+    <section class="toggle-row" aria-label="AI Mode">
+      <div>
+        <strong id="ai-label">AI Mode</strong>
+        <div class="hint" id="ai-hint">Show a demo AI summary above results.</div>
+      </div>
+      <button type="button" id="ai-toggle" class="switch" role="switch"
+              aria-checked="true" aria-labelledby="ai-label" aria-describedby="ai-hint">
+        <span class="knob"></span>
+        <span class="state" id="ai-state">ON</span>
+      </button>
+    </section>
+
+    <form id="search-form" role="search" class="search">
+      <label for="q" class="sr">Search the demo results</label>
+      <input id="q" type="search" placeholder="Try: coppa, retrieval, homework, search engine…" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="ai-off-note" class="note" hidden>AI features are off for this account.</p>
+
+    <section id="ai-panel" class="ai-panel" aria-live="polite">
+      <h2>AI summary <span class="badge">DEMO SUMMARY</span></h2>
+      <p id="ai-text"></p>
+      <p class="small">Generated locally from the matched demo snippets with a simple template. No AI model or API is used.</p>
+    </section>
+
+    <p id="count" class="count" aria-live="polite"></p>
+    <ol id="results" class="results"></ol>
+
+    <details class="admin" open>
+      <summary>Admin controls (demo)</summary>
+      <p class="small">Mimics school/parent controls. Unchecking a feature turns it off for this account.</p>
+      <ul>
+        <li><label><input type="checkbox" data-feature="overviews" checked> AI Overviews</label></li>
+        <li><label><input type="checkbox" data-feature="aimode" checked> AI Mode</label></li>
+        <li><label><input type="checkbox" data-feature="lens" checked> Lens</label></li>
+        <li><label><input type="checkbox" data-feature="gemini" checked> Gemini for children</label></li>
+      </ul>
+      <p class="small">State: <span id="admin-state"></span></p>
+      <p id="lens-box" class="small"></p>
+    </details>
+  </main>
+
+  <footer>
+    All results shown are invented <strong>DEMO DATA</strong> (example.com URLs), not real Google results.
+    Based on the article
+    <a href="https://blogllm.com/p/google-search-without-ai-mode-ftc-settlement">Google search without AI Mode and the FTC settlement</a>.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
