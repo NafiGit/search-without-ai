@@ -4,6 +4,16 @@ A tiny static demo of the idea in the BlogLLM article about Google's FTC settlem
 
 **This is not Google and uses no Google data.** All results are invented **demo data** (example.com URLs), and the AI summary is a local text template, not a model.
 
+## Screenshots
+
+AI Mode ON, with the demo summary panel above the results:
+
+![Search without AI demo with AI Mode on, showing a labelled demo summary panel above plain demo results](docs/images/ai-mode-on.png)
+
+AI Mode OFF, plain ranked results only:
+
+![Search without AI demo with AI Mode off, showing plain ranked demo results and the note that AI features are off for this account](docs/images/ai-mode-off.png)
+
 ## What it shows
 
 - **AI Mode toggle** (accessible switch, `aria-checked`, keyboard usable).
